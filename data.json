@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "risk_score": 57,
   "risk_level": "较高风险",
   "model_version": "1.3",
@@ -11,7 +11,7 @@
     },
     "vix": {
       "name": "VIX",
-      "value": 21.84,
+      "value": 21.67,
       "status": "中等"
     },
     "treasury10y": {
@@ -27,7 +27,7 @@
   },
   "risk_components": {
     "trend": 64,
-    "volatility": 89,
+    "volatility": 87,
     "rates": 45,
     "market": 46,
     "participation": 20
@@ -35,8 +35,8 @@
   "details": {
     "nasdaq_ma50": 25696.19,
     "nasdaq_ma200": 25221.81,
-    "vix_percentile": 85.1,
-    "vix_20d_change": 9.64,
+    "vix_percentile": 84.7,
+    "vix_20d_change": 8.79,
     "treasury10y": 5.022,
     "treasury_percentile": 87.7,
     "treasury_20d_change": 0.185,
