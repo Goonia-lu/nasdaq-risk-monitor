@@ -655,5 +655,14 @@
     "rates": 38,
     "market": 46,
     "participation": 20
+  },
+  {
+    "date": "2026-12-10",
+    "score": 56,
+    "trend": 64,
+    "volatility": 86,
+    "rates": 17,
+    "market": 58,
+    "participation": 20
   }
 ]
