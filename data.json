@@ -1,50 +1,50 @@
 {
-  "updated": "2026-12-11",
-  "risk_score": 60,
+  "updated": "2026-12-12",
+  "risk_score": 53,
   "risk_level": "较高风险",
   "model_version": "1.3",
   "indicators": {
     "nasdaq": {
       "name": "纳斯达克",
-      "value": 23334.34,
+      "value": 23587.96,
       "status": "正常"
     },
     "vix": {
       "name": "VIX",
-      "value": 26.23,
-      "status": "偏高"
+      "value": 23.25,
+      "status": "中等"
     },
     "treasury10y": {
       "name": "美国10年期国债收益率",
-      "value": 4.929,
+      "value": 4.883,
       "status": "中等"
     },
     "participation": {
       "name": "市场参与度",
-      "value": -1.04,
+      "value": -2.04,
       "status": "正常"
     }
   },
   "risk_components": {
     "trend": 64,
-    "volatility": 96,
-    "rates": 17,
-    "market": 69,
+    "volatility": 77,
+    "rates": 11,
+    "market": 58,
     "participation": 20
   },
   "details": {
-    "nasdaq_ma50": 25450.23,
-    "nasdaq_ma200": 25240.41,
-    "vix_percentile": 94.1,
-    "vix_20d_change": 35.91,
-    "treasury10y": 4.929,
-    "treasury_percentile": 79.0,
-    "treasury_20d_change": -0.069,
-    "treasury_60d_change": -0.077,
-    "treasury_20d_change_percentile": 21.1,
-    "treasury_60d_change_percentile": 0.5,
-    "nasdaq_20d_return": -8.01,
-    "nasdaq_drawdown": -15.45,
-    "qqq_qqew_60d_spread": -1.04
+    "nasdaq_ma50": 25384.56,
+    "nasdaq_ma200": 25243.96,
+    "vix_percentile": 85.9,
+    "vix_20d_change": 1.48,
+    "treasury10y": 4.883,
+    "treasury_percentile": 75.8,
+    "treasury_20d_change": -0.22,
+    "treasury_60d_change": -0.064,
+    "treasury_20d_change_percentile": 6.5,
+    "treasury_60d_change_percentile": 1.0,
+    "nasdaq_20d_return": -6.16,
+    "nasdaq_drawdown": -14.54,
+    "qqq_qqew_60d_spread": -2.04
   }
 }
