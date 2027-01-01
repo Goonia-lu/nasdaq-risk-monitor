@@ -853,5 +853,14 @@
     "rates": 37,
     "market": 46,
     "participation": 20
+  },
+  {
+    "date": "2027-01-01",
+    "score": 44,
+    "trend": 52,
+    "volatility": 45,
+    "rates": 37,
+    "market": 46,
+    "participation": 20
   }
 ]
